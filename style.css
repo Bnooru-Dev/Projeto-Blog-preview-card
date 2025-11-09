@@ -1,0 +1,122 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+}
+:root{
+     --main-color: hsl(47, 88%, 63%);
+     --color-font: black;
+     --main-font: Figtree, sans-serif;
+     --font-bold: 900;
+     --font-semi-bold: 600;
+     --font-normal: 400;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--main-color);
+}
+
+.principal{
+    
+    font-family: var(--main-font);
+    height: 100vh;
+
+    width: min(100%, clamp(16rem, 60vw, 20rem));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    
+}
+.card{
+    
+    box-sizing: border-box;
+    padding: 1rem 1rem 1rem 1rem ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: solid black 0.15rem;
+    border-radius: 1rem;
+    background-color: white;
+    gap: 1rem;
+    box-shadow: 0.625rem 0.625rem 0rem 0rem var(--color-font);
+    
+
+
+}
+.card-ilustracao img{
+    width: 18rem;
+    border-radius: 1rem;
+}
+.card-info{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+
+}
+.card-info-learning {
+    font-weight: var(--font-bold);
+    background-color:var(--main-color);
+    padding: 0.45rem 0.7rem ;
+    font-size: 1rem;
+    border-radius: 0.25rem;
+}
+.card-info-ano{
+    font-weight: var(--font-semi-bold);
+}
+.card-info-link{
+    text-decoration: none;
+    font-weight: var(--font-bold);
+    font-size: 1.3rem;
+    color: var(--color-font);
+}
+.card-info-link:hover{
+    color:var(--main-color);
+}
+
+.card-info-descricao{
+    line-height: 150%;
+    font-weight: var(--font-normal);
+    font-size: 0.875rem;
+}
+.card-info-foot{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1rem;
+    padding-bottom: 0.3rem;
+ 
+}
+.card-info-foot-avatar{
+    max-width: 20% ;
+    height: auto;
+}
+.card-info-foot-name{
+    font-weight: var(--font-bold);
+    font-size: 1.2rem;
+}
+@media (min-width: 48rem){
+
+
+
+    .principal{
+        width: min(100%, 24rem);
+    }
+
+    .card-ilustracao img{
+        width: 24rem;
+
+    }
+    .card-info-descricao{
+    font-size: 1rem;
+    
+}
+}
